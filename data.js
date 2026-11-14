@@ -1,8 +1,8 @@
 window.HEATMAP_META = {
   "title": "光通訊 / CPO 供應鏈熱力圖",
   "subtitle": "六大環節、跨市場上市公司、同公司可重複出現在多個供應鏈位置。",
-  "lastUpdated": "2026-11-07",
-  "dateRange": "2026-10-30 → 2026-11-06",
+  "lastUpdated": "2026-11-14",
+  "dateRange": "2026-11-06 → 2026-11-13",
   "totalTiles": 126,
   "totalCompanies": 97,
   "quoteSymbolsUpdated": 97,
@@ -11,14 +11,14 @@ window.HEATMAP_META = {
     "ok": 126
   },
   "topGainer": {
-    "ticker": "600498.SH",
-    "name": "烽火通信",
-    "change": 3.13
+    "ticker": "3661.TW",
+    "name": "世芯-KY",
+    "change": 42.05
   },
   "topLoser": {
-    "ticker": "LITE",
-    "name": "Lumentum",
-    "change": -35.94
+    "ticker": "LWLG",
+    "name": "Lightwave Logic",
+    "change": -26.54
   },
   "dataNote": "來源：Google Sheet / remote CSV；已更新 97 個報價代號的週漲跌。"
 };
@@ -71,16 +71,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Switch ASIC",
     "role": "Tomahawk / Jericho switch silicon",
-    "change": -9.93,
+    "change": 18.16,
     "tags": [
       "ASIC",
       "switch"
     ],
     "priceStatus": "ok",
-    "latestClose": 293.69000244140625,
-    "referenceClose": 326.0799865722656,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 347.010009765625,
+    "referenceClose": 293.69000244140625,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "NVDA",
@@ -90,16 +90,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "GPU / Network ASIC",
     "role": "GPU, NVLink, Spectrum-X ecosystem",
-    "change": -8.8,
+    "change": -12.75,
     "tags": [
       "GPU",
       "networking"
     ],
     "priceStatus": "ok",
-    "latestClose": 186.63999938964844,
-    "referenceClose": 204.63999938964844,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 162.85000610351562,
+    "referenceClose": 186.63999938964844,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "MRVL",
@@ -109,16 +109,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "DSP / PAM4",
     "role": "Optical DSP, custom silicon, DCI chips",
-    "change": -28.11,
+    "change": 11.02,
     "tags": [
       "DSP",
       "custom silicon"
     ],
     "priceStatus": "ok",
-    "latestClose": 141.1999969482422,
-    "referenceClose": 196.39999389648438,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 156.75999450683594,
+    "referenceClose": 141.1999969482422,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CRDO",
@@ -128,16 +128,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Retimer / DSP",
     "role": "High-speed connectivity and optical DSP",
-    "change": -20.19,
+    "change": 9.13,
     "tags": [
       "DSP",
       "retimer"
     ],
     "priceStatus": "ok",
-    "latestClose": 120.51000213623047,
-    "referenceClose": 150.99000549316406,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 131.50999450683594,
+    "referenceClose": 120.51000213623047,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "ALAB",
@@ -147,16 +147,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "PCIe / CXL",
     "role": "AI data-center connectivity silicon",
-    "change": -26.28,
+    "change": 16.32,
     "tags": [
       "retimer",
       "CXL"
     ],
     "priceStatus": "ok",
-    "latestClose": 190.7100067138672,
-    "referenceClose": 258.70001220703125,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 221.8300018310547,
+    "referenceClose": 190.7100067138672,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "MTSI",
@@ -166,16 +166,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Analog IC",
     "role": "Laser drivers, TIAs, high-speed analog",
-    "change": -9.99,
+    "change": 9.99,
     "tags": [
       "driver",
       "TIA"
     ],
     "priceStatus": "ok",
-    "latestClose": 210.97999572753906,
-    "referenceClose": 234.38999938964844,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 232.05999755859375,
+    "referenceClose": 210.97999572753906,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "SMTC",
@@ -185,15 +185,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Signal IC",
     "role": "Signal integrity and optical analog ICs",
-    "change": -18.97,
+    "change": 11.03,
     "tags": [
       "signal"
     ],
     "priceStatus": "ok",
-    "latestClose": 103.20999908447266,
-    "referenceClose": 127.37999725341797,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 114.58999633789062,
+    "referenceClose": 103.20999908447266,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CSCO",
@@ -203,16 +203,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Network silicon",
     "role": "Silicon One and Acacia optical stack",
-    "change": -10.2,
+    "change": 1.91,
     "tags": [
       "switch",
       "acacia"
     ],
     "priceStatus": "ok",
-    "latestClose": 93.8499984741211,
-    "referenceClose": 104.51000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 95.63999938964844,
+    "referenceClose": 93.8499984741211,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CIEN",
@@ -222,16 +222,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Coherent DSP",
     "role": "WaveLogic coherent DSP and systems",
-    "change": -24.11,
+    "change": 15.26,
     "tags": [
       "coherent",
       "DSP"
     ],
     "priceStatus": "ok",
-    "latestClose": 243.38999938964844,
-    "referenceClose": 320.7200012207031,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 280.5400085449219,
+    "referenceClose": 243.38999938964844,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "AMD",
@@ -241,15 +241,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "AI accelerator",
     "role": "AI accelerators and adaptive compute",
-    "change": -11.05,
+    "change": 18.93,
     "tags": [
       "accelerator"
     ],
     "priceStatus": "ok",
-    "latestClose": 449.0400085449219,
-    "referenceClose": 504.79998779296875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 534.0599975585938,
+    "referenceClose": 449.0400085449219,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "INTC",
@@ -259,16 +259,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Foundry / I/O",
     "role": "Foundry, Ethernet, historical silicon photonics",
-    "change": -14.42,
+    "change": 6.01,
     "tags": [
       "foundry",
       "ethernet"
     ],
     "priceStatus": "ok",
-    "latestClose": 56.279998779296875,
-    "referenceClose": 65.76000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 59.65999984741211,
+    "referenceClose": 56.279998779296875,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "QCOM",
@@ -278,15 +278,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Connectivity IC",
     "role": "High-speed connectivity and edge AI silicon",
-    "change": 0.38,
+    "change": 4.27,
     "tags": [
       "connectivity"
     ],
     "priceStatus": "ok",
-    "latestClose": 165.41000366210938,
-    "referenceClose": 164.7899932861328,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 172.47000122070312,
+    "referenceClose": 165.41000366210938,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3661.TW",
@@ -296,16 +296,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "ASIC design",
     "role": "Advanced-node custom ASIC design service",
-    "change": -17.37,
+    "change": 42.05,
     "tags": [
       "ASIC",
       "design"
     ],
     "priceStatus": "ok",
-    "latestClose": 2830.0,
-    "referenceClose": 3425.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4020.0,
+    "referenceClose": 2830.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3443.TW",
@@ -315,16 +315,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "ASIC design",
     "role": "GUC ASIC design and implementation",
-    "change": -18.73,
+    "change": 38.76,
     "tags": [
       "ASIC",
       "design"
     ],
     "priceStatus": "ok",
-    "latestClose": 6205.0,
-    "referenceClose": 7635.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 8610.0,
+    "referenceClose": 6205.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2454.TW",
@@ -334,15 +334,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Connectivity SoC",
     "role": "Networking, SerDes and edge AI chip exposure",
-    "change": -13.41,
+    "change": 21.53,
     "tags": [
       "SoC"
     ],
     "priceStatus": "ok",
-    "latestClose": 3390.0,
-    "referenceClose": 3915.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4120.0,
+    "referenceClose": 3390.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "5274.TWO",
@@ -352,15 +352,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "BMC",
     "role": "Server management silicon",
-    "change": -28.77,
+    "change": 5.49,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 11375.0,
-    "referenceClose": 15970.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 12000.0,
+    "referenceClose": 11375.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "688536.SH",
@@ -370,15 +370,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Analog IC",
     "role": "Analog and signal-chain ICs",
-    "change": -5.93,
+    "change": -6.83,
     "tags": [
       "analog"
     ],
     "priceStatus": "ok",
-    "latestClose": 253.97999572753906,
-    "referenceClose": 270.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 236.63999938964844,
+    "referenceClose": 253.97999572753906,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "688498.SH",
@@ -388,15 +388,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "asic",
     "sub": "Laser driver link",
     "role": "Optical chip supplier with upstream exposure",
-    "change": -13.08,
+    "change": 12.39,
     "tags": [
       "optical chip"
     ],
     "priceStatus": "ok",
-    "latestClose": 598.9000244140625,
-    "referenceClose": 688.989990234375,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 673.0999755859375,
+    "referenceClose": 598.9000244140625,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2330.TW",
@@ -406,16 +406,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Foundry",
     "role": "Advanced-node and packaging platform for CPO ecosystem",
-    "change": -9.92,
+    "change": 10.07,
     "tags": [
       "foundry",
       "CoWoS"
     ],
     "priceStatus": "ok",
-    "latestClose": 2135.0,
-    "referenceClose": 2370.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 2350.0,
+    "referenceClose": 2135.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "AVGO",
@@ -425,16 +425,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Co-packaged optics",
     "role": "CPO roadmap and switch silicon integration",
-    "change": -9.93,
+    "change": 18.16,
     "tags": [
       "CPO",
       "switch"
     ],
     "priceStatus": "ok",
-    "latestClose": 293.69000244140625,
-    "referenceClose": 326.0799865722656,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 347.010009765625,
+    "referenceClose": 293.69000244140625,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "NVDA",
@@ -444,16 +444,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical I/O ecosystem",
     "role": "AI cluster architecture drives optical I/O demand",
-    "change": -8.8,
+    "change": -12.75,
     "tags": [
       "AI",
       "optical I/O"
     ],
     "priceStatus": "ok",
-    "latestClose": 186.63999938964844,
-    "referenceClose": 204.63999938964844,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 162.85000610351562,
+    "referenceClose": 186.63999938964844,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "MRVL",
@@ -463,16 +463,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical platform",
     "role": "DSP plus silicon photonics partnership ecosystem",
-    "change": -28.11,
+    "change": 11.02,
     "tags": [
       "DSP",
       "SiPh"
     ],
     "priceStatus": "ok",
-    "latestClose": 141.1999969482422,
-    "referenceClose": 196.39999389648438,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 156.75999450683594,
+    "referenceClose": 141.1999969482422,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "INTC",
@@ -482,16 +482,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Silicon photonics",
     "role": "Integrated silicon photonics and foundry capabilities",
-    "change": -14.42,
+    "change": 6.01,
     "tags": [
       "SiPh",
       "foundry"
     ],
     "priceStatus": "ok",
-    "latestClose": 56.279998779296875,
-    "referenceClose": 65.76000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 59.65999984741211,
+    "referenceClose": 56.279998779296875,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "COHR",
@@ -501,16 +501,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical engine",
     "role": "Lasers, transceivers and optical engine building blocks",
-    "change": -8.33,
+    "change": 13.14,
     "tags": [
       "laser",
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 192.80999755859375,
-    "referenceClose": 210.32000732421875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 218.14999389648438,
+    "referenceClose": 192.80999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "LITE",
@@ -520,16 +520,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical engine",
     "role": "Datacom lasers and optical components",
-    "change": -35.94,
+    "change": 10.77,
     "tags": [
       "laser",
       "datacom"
     ],
     "priceStatus": "ok",
-    "latestClose": 538.5900268554688,
-    "referenceClose": 840.7000122070312,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 596.6199951171875,
+    "referenceClose": 538.5900268554688,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "STM",
@@ -539,15 +539,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Photonics platform",
     "role": "Photonics and advanced semiconductor platform exposure",
-    "change": -10.74,
+    "change": 12.01,
     "tags": [
       "photonics"
     ],
     "priceStatus": "ok",
-    "latestClose": 41.720001220703125,
-    "referenceClose": 46.7400016784668,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 46.72999954223633,
+    "referenceClose": 41.720001220703125,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "GFS",
@@ -557,16 +557,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Specialty foundry",
     "role": "Silicon photonics and specialty process platform",
-    "change": -7.83,
+    "change": 7.38,
     "tags": [
       "foundry",
       "SiPh"
     ],
     "priceStatus": "ok",
-    "latestClose": 38.619998931884766,
-    "referenceClose": 41.900001525878906,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 41.470001220703125,
+    "referenceClose": 38.619998931884766,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "TSEM",
@@ -576,15 +576,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Specialty foundry",
     "role": "Analog, photonics and specialty manufacturing",
-    "change": -17.5,
+    "change": 6.95,
     "tags": [
       "foundry"
     ],
     "priceStatus": "ok",
-    "latestClose": 137.33999633789062,
-    "referenceClose": 166.47999572753906,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 146.88999938964844,
+    "referenceClose": 137.33999633789062,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "NOK",
@@ -594,15 +594,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical systems",
     "role": "Photonic service engines and coherent optics",
-    "change": -10.51,
+    "change": 5.35,
     "tags": [
       "coherent"
     ],
     "priceStatus": "ok",
-    "latestClose": 7.659999847412109,
-    "referenceClose": 8.5600004196167,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 8.069999694824219,
+    "referenceClose": 7.659999847412109,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CSCO",
@@ -612,16 +612,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Acacia optics",
     "role": "Coherent modules and optical interconnect roadmap",
-    "change": -10.2,
+    "change": 1.91,
     "tags": [
       "Acacia",
       "coherent"
     ],
     "priceStatus": "ok",
-    "latestClose": 93.8499984741211,
-    "referenceClose": 104.51000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 95.63999938964844,
+    "referenceClose": 93.8499984741211,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CIEN",
@@ -631,15 +631,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Coherent optics",
     "role": "Coherent optical engine and network platforms",
-    "change": -24.11,
+    "change": 15.26,
     "tags": [
       "coherent"
     ],
     "priceStatus": "ok",
-    "latestClose": 243.38999938964844,
-    "referenceClose": 320.7200012207031,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 280.5400085449219,
+    "referenceClose": 243.38999938964844,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "POET",
@@ -649,15 +649,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical interposer",
     "role": "Optical interposer platform for transceivers",
-    "change": -2.5,
+    "change": 1.18,
     "tags": [
       "interposer"
     ],
     "priceStatus": "ok",
-    "latestClose": 5.070000171661377,
-    "referenceClose": 5.199999809265137,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 5.130000114440918,
+    "referenceClose": 5.070000171661377,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "LWLG",
@@ -667,15 +667,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "EO polymer",
     "role": "Electro-optic polymer material platform",
-    "change": -8.0,
+    "change": -26.54,
     "tags": [
       "material"
     ],
     "priceStatus": "ok",
-    "latestClose": 4.369999885559082,
-    "referenceClose": 4.75,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 3.2100000381469727,
+    "referenceClose": 4.369999885559082,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4966.TWO",
@@ -685,15 +685,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "High-speed interface",
     "role": "High-speed interface ICs and data transmission",
-    "change": -17.89,
+    "change": 4.41,
     "tags": [
       "interface"
     ],
     "priceStatus": "ok",
-    "latestClose": 385.5,
-    "referenceClose": 469.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 402.5,
+    "referenceClose": 385.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6789.TW",
@@ -703,15 +703,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "Optical process",
     "role": "Optical semiconductor process and sensor platform",
-    "change": -20.07,
+    "change": 21.92,
     "tags": [
       "process"
     ],
     "priceStatus": "ok",
-    "latestClose": 328.5,
-    "referenceClose": 411.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 400.5,
+    "referenceClose": 328.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "688313.SH",
@@ -721,16 +721,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "sipic",
     "sub": "PLC / optical chip",
     "role": "PLC splitter, AWG and optical chip supplier",
-    "change": -8.78,
+    "change": 13.91,
     "tags": [
       "PLC",
       "chip"
     ],
     "priceStatus": "ok",
-    "latestClose": 84.41000366210938,
-    "referenceClose": 92.52999877929688,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 96.1500015258789,
+    "referenceClose": 84.41000366210938,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "COHR",
@@ -740,16 +740,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Laser / InP",
     "role": "InP lasers, VCSELs, coherent and datacom components",
-    "change": -8.33,
+    "change": 13.14,
     "tags": [
       "InP",
       "laser"
     ],
     "priceStatus": "ok",
-    "latestClose": 192.80999755859375,
-    "referenceClose": 210.32000732421875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 218.14999389648438,
+    "referenceClose": 192.80999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "LITE",
@@ -759,16 +759,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Datacom laser",
     "role": "EML, DFB and high-speed datacom laser supply",
-    "change": -35.94,
+    "change": 10.77,
     "tags": [
       "EML",
       "DFB"
     ],
     "priceStatus": "ok",
-    "latestClose": 538.5900268554688,
-    "referenceClose": 840.7000122070312,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 596.6199951171875,
+    "referenceClose": 538.5900268554688,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "MTSI",
@@ -778,16 +778,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Laser driver / TIA",
     "role": "Laser drivers, TIAs and analog front-end",
-    "change": -9.99,
+    "change": 9.99,
     "tags": [
       "driver",
       "TIA"
     ],
     "priceStatus": "ok",
-    "latestClose": 210.97999572753906,
-    "referenceClose": 234.38999938964844,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 232.05999755859375,
+    "referenceClose": 210.97999572753906,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "IPGP",
@@ -797,15 +797,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Fiber laser",
     "role": "Laser technology and optical components",
-    "change": -10.03,
+    "change": 3.78,
     "tags": [
       "laser"
     ],
     "priceStatus": "ok",
-    "latestClose": 65.30999755859375,
-    "referenceClose": 72.58999633789062,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 67.77999877929688,
+    "referenceClose": 65.30999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "AXTI",
@@ -815,15 +815,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Substrate",
     "role": "Compound semiconductor substrates",
-    "change": -29.39,
+    "change": 7.61,
     "tags": [
       "substrate"
     ],
     "priceStatus": "ok",
-    "latestClose": 38.880001068115234,
-    "referenceClose": 55.060001373291016,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 41.84000015258789,
+    "referenceClose": 38.880001068115234,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "IQE.L",
@@ -833,15 +833,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Epitaxy",
     "role": "Compound semiconductor epitaxy wafers",
-    "change": -16.69,
+    "change": 9.76,
     "tags": [
       "epi"
     ],
     "priceStatus": "ok",
-    "latestClose": 28.700000762939453,
-    "referenceClose": 34.45000076293945,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 31.5,
+    "referenceClose": 28.700000762939453,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "5802.T",
@@ -851,16 +851,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Optical device",
     "role": "Compound semiconductor and optical components",
-    "change": -23.16,
+    "change": 11.69,
     "tags": [
       "InP",
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 1360.0,
-    "referenceClose": 1770.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1519.0,
+    "referenceClose": 1360.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6503.T",
@@ -870,15 +870,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Optical device",
     "role": "Optical devices, lasers and industrial electronics",
-    "change": -3.08,
+    "change": 5.74,
     "tags": [
       "laser"
     ],
     "priceStatus": "ok",
-    "latestClose": 4497.0,
-    "referenceClose": 4640.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4755.0,
+    "referenceClose": 4497.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6965.T",
@@ -888,15 +888,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Photonics",
     "role": "Photodetectors, optoelectronics and photonics devices",
-    "change": -12.55,
+    "change": 15.97,
     "tags": [
       "detector"
     ],
     "priceStatus": "ok",
-    "latestClose": 1881.5,
-    "referenceClose": 2151.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 2182.0,
+    "referenceClose": 1881.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "AMS.SW",
@@ -906,15 +906,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Emitter",
     "role": "Emitters, sensors and photonics devices",
-    "change": -21.06,
+    "change": 3.81,
     "tags": [
       "emitter"
     ],
     "priceStatus": "ok",
-    "latestClose": 14.6899995803833,
-    "referenceClose": 18.610000610351562,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 15.25,
+    "referenceClose": 14.6899995803833,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3105.TWO",
@@ -924,15 +924,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "GaAs foundry",
     "role": "GaAs foundry with photonics-adjacent capabilities",
-    "change": -29.76,
+    "change": 39.9,
     "tags": [
       "GaAs"
     ],
     "priceStatus": "ok",
-    "latestClose": 406.0,
-    "referenceClose": 578.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 568.0,
+    "referenceClose": 406.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3081.TWO",
@@ -942,16 +942,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Epitaxy",
     "role": "III-V epitaxy wafers for optical communications",
-    "change": -26.16,
+    "change": 20.57,
     "tags": [
       "epi",
       "III-V"
     ],
     "priceStatus": "ok",
-    "latestClose": 1750.0,
-    "referenceClose": 2370.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 2110.0,
+    "referenceClose": 1750.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2455.TW",
@@ -961,15 +961,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Epitaxy",
     "role": "GaAs/InP epitaxy and compound semiconductor materials",
-    "change": -28.64,
+    "change": 22.88,
     "tags": [
       "epi"
     ],
     "priceStatus": "ok",
-    "latestClose": 319.0,
-    "referenceClose": 447.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 392.0,
+    "referenceClose": 319.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "8086.TWO",
@@ -979,15 +979,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Compound semiconductor",
     "role": "GaAs foundry and compound semiconductor devices",
-    "change": -20.79,
+    "change": 14.06,
     "tags": [
       "GaAs"
     ],
     "priceStatus": "ok",
-    "latestClose": 90.30000305175781,
-    "referenceClose": 114.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 103.0,
+    "referenceClose": 90.30000305175781,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4991.TWO",
@@ -997,15 +997,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Compound semiconductor",
     "role": "Compound semiconductor and optical device exposure",
-    "change": -25.0,
+    "change": 25.09,
     "tags": [
       "compound"
     ],
     "priceStatus": "ok",
-    "latestClose": 291.0,
-    "referenceClose": 388.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 364.0,
+    "referenceClose": 291.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4979.TWO",
@@ -1015,15 +1015,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Optical component",
     "role": "Optical communication components and modules",
-    "change": -29.08,
+    "change": 19.56,
     "tags": [
       "optical"
     ],
     "priceStatus": "ok",
-    "latestClose": 317.0,
-    "referenceClose": 447.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 379.0,
+    "referenceClose": 317.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "688498.SH",
@@ -1033,15 +1033,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Laser chip",
     "role": "Optical communication laser chips",
-    "change": -13.08,
+    "change": 12.39,
     "tags": [
       "laser chip"
     ],
     "priceStatus": "ok",
-    "latestClose": 598.9000244140625,
-    "referenceClose": 688.989990234375,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 673.0999755859375,
+    "referenceClose": 598.9000244140625,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "000988.SZ",
@@ -1051,15 +1051,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "laser",
     "sub": "Laser / module",
     "role": "Laser equipment and optical communication products",
-    "change": 1.79,
+    "change": 3.68,
     "tags": [
       "laser"
     ],
     "priceStatus": "ok",
-    "latestClose": 63.2599983215332,
-    "referenceClose": 62.150001525878906,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 65.58999633789062,
+    "referenceClose": 63.2599983215332,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "APH",
@@ -1069,15 +1069,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Connector",
     "role": "High-speed interconnect and optical connector ecosystem",
-    "change": -5.94,
+    "change": 4.88,
     "tags": [
       "connector"
     ],
     "priceStatus": "ok",
-    "latestClose": 74.58999633789062,
-    "referenceClose": 79.30000305175781,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 78.2300033569336,
+    "referenceClose": 74.58999633789062,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "GLW",
@@ -1087,15 +1087,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber / glass",
     "role": "Optical fiber, glass and datacenter cabling",
-    "change": -13.93,
+    "change": 7.49,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 106.12999725341797,
-    "referenceClose": 123.30999755859375,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 114.08000183105469,
+    "referenceClose": 106.12999725341797,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "TEL",
@@ -1105,15 +1105,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Connector",
     "role": "Connectors, cable assemblies and sensors",
-    "change": -2.83,
+    "change": 4.51,
     "tags": [
       "connector"
     ],
     "priceStatus": "ok",
-    "latestClose": 207.00999450683594,
-    "referenceClose": 213.02999877929688,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 216.33999633789062,
+    "referenceClose": 207.00999450683594,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "COHR",
@@ -1123,15 +1123,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical component",
     "role": "Lasers, modulators and optical subassemblies",
-    "change": -8.33,
+    "change": 13.14,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 192.80999755859375,
-    "referenceClose": 210.32000732421875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 218.14999389648438,
+    "referenceClose": 192.80999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "LITE",
@@ -1141,15 +1141,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical component",
     "role": "Lasers and optical communication components",
-    "change": -35.94,
+    "change": 10.77,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 538.5900268554688,
-    "referenceClose": 840.7000122070312,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 596.6199951171875,
+    "referenceClose": 538.5900268554688,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "FN",
@@ -1159,15 +1159,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Manufacturing",
     "role": "Precision optical manufacturing and assembly",
-    "change": -0.05,
+    "change": 0.26,
     "tags": [
       "manufacturing"
     ],
     "priceStatus": "ok",
-    "latestClose": 327.1300048828125,
-    "referenceClose": 327.2900085449219,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 327.9800109863281,
+    "referenceClose": 327.1300048828125,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3711.TW",
@@ -1177,15 +1177,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Advanced packaging",
     "role": "Semiconductor packaging and system-in-package",
-    "change": -21.11,
+    "change": 13.47,
     "tags": [
       "packaging"
     ],
     "priceStatus": "ok",
-    "latestClose": 527.0,
-    "referenceClose": 668.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 598.0,
+    "referenceClose": 527.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2449.TW",
@@ -1195,15 +1195,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Test",
     "role": "IC testing services for high-speed chips",
-    "change": -18.74,
+    "change": 3.64,
     "tags": [
       "test"
     ],
     "priceStatus": "ok",
-    "latestClose": 206.0,
-    "referenceClose": 253.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 213.5,
+    "referenceClose": 206.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6515.TW",
@@ -1213,15 +1213,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Probe card / socket",
     "role": "High-speed test interface and sockets",
-    "change": -27.82,
+    "change": 24.89,
     "tags": [
       "test"
     ],
     "priceStatus": "ok",
-    "latestClose": 3295.0,
-    "referenceClose": 4565.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4115.0,
+    "referenceClose": 3295.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6223.TWO",
@@ -1231,15 +1231,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Probe card",
     "role": "Probe cards and testing interface",
-    "change": -25.27,
+    "change": 35.56,
     "tags": [
       "test"
     ],
     "priceStatus": "ok",
-    "latestClose": 3445.0,
-    "referenceClose": 4610.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4670.0,
+    "referenceClose": 3445.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3037.TW",
@@ -1249,15 +1249,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Substrate",
     "role": "IC substrate and advanced PCB",
-    "change": -26.49,
+    "change": 7.98,
     "tags": [
       "substrate"
     ],
     "priceStatus": "ok",
-    "latestClose": 727.0,
-    "referenceClose": 989.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 785.0,
+    "referenceClose": 727.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3189.TW",
@@ -1267,15 +1267,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Substrate",
     "role": "IC substrate supplier",
-    "change": -28.0,
+    "change": -0.45,
     "tags": [
       "substrate"
     ],
     "priceStatus": "ok",
-    "latestClose": 671.0,
-    "referenceClose": 932.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 668.0,
+    "referenceClose": 671.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "8046.TW",
@@ -1285,15 +1285,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Substrate",
     "role": "IC substrate and PCB",
-    "change": -26.47,
+    "change": 11.66,
     "tags": [
       "substrate"
     ],
     "priceStatus": "ok",
-    "latestClose": 875.0,
-    "referenceClose": 1190.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 977.0,
+    "referenceClose": 875.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2383.TW",
@@ -1303,15 +1303,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Copper clad laminate",
     "role": "High-speed CCL for AI servers and switches",
-    "change": -18.29,
+    "change": 10.34,
     "tags": [
       "CCL"
     ],
     "priceStatus": "ok",
-    "latestClose": 3820.0,
-    "referenceClose": 4675.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4215.0,
+    "referenceClose": 3820.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6442.TW",
@@ -1321,15 +1321,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Connector / RF",
     "role": "Connectors and optical communication components",
-    "change": -18.29,
+    "change": 15.42,
     "tags": [
       "connector"
     ],
     "priceStatus": "ok",
-    "latestClose": 1005.0,
-    "referenceClose": 1230.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1160.0,
+    "referenceClose": 1005.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3363.TWO",
@@ -1339,15 +1339,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber component",
     "role": "Fiber optic components and passive devices",
-    "change": -24.03,
+    "change": 4.44,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 360.5,
-    "referenceClose": 474.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 376.5,
+    "referenceClose": 360.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3450.TW",
@@ -1357,15 +1357,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical subassembly",
     "role": "Optical communication subassemblies and packaging",
-    "change": -24.45,
+    "change": 18.12,
     "tags": [
       "OSA"
     ],
     "priceStatus": "ok",
-    "latestClose": 309.0,
-    "referenceClose": 409.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 365.0,
+    "referenceClose": 309.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6451.TW",
@@ -1375,15 +1375,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "SiP / optical packaging",
     "role": "System-in-package and optical communication assembly",
-    "change": -26.14,
+    "change": 17.28,
     "tags": [
       "SiP"
     ],
     "priceStatus": "ok",
-    "latestClose": 243.0,
-    "referenceClose": 329.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 285.0,
+    "referenceClose": 243.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3163.TWO",
@@ -1393,15 +1393,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber component",
     "role": "Fiber arrays, splitters and optical passive components",
-    "change": -22.4,
+    "change": 28.1,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 395.0,
-    "referenceClose": 509.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 506.0,
+    "referenceClose": 395.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6530.TWO",
@@ -1411,15 +1411,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical component",
     "role": "Optical communication component supplier",
-    "change": -19.24,
+    "change": 11.61,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 66.30000305175781,
-    "referenceClose": 82.0999984741211,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 74.0,
+    "referenceClose": 66.30000305175781,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "300394.SZ",
@@ -1429,15 +1429,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical component",
     "role": "Optical passive components and precision parts",
-    "change": -17.57,
+    "change": 2.45,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 122.0,
-    "referenceClose": 148.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 124.98999786376953,
+    "referenceClose": 122.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "300548.SZ",
@@ -1447,15 +1447,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Optical component",
     "role": "Optical passive and active components",
-    "change": -15.93,
+    "change": 15.74,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 106.0,
-    "referenceClose": 126.08000183105469,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 122.68000030517578,
+    "referenceClose": 106.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "601869.SH",
@@ -1465,15 +1465,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber",
     "role": "Optical fiber and cable",
-    "change": -5.09,
+    "change": 4.38,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 240.0,
-    "referenceClose": 252.8800048828125,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 250.50999450683594,
+    "referenceClose": 240.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "600487.SH",
@@ -1483,15 +1483,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber / cable",
     "role": "Fiber cable and optical network products",
-    "change": -3.58,
+    "change": 1.71,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 40.900001525878906,
-    "referenceClose": 42.41999816894531,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 41.599998474121094,
+    "referenceClose": 40.900001525878906,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "5801.T",
@@ -1501,15 +1501,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber / cable",
     "role": "Optical fiber, cable and network materials",
-    "change": -30.15,
+    "change": 10.59,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 1960.0,
-    "referenceClose": 2806.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 2167.5,
+    "referenceClose": 1960.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "5803.T",
@@ -1519,15 +1519,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Fiber / cable",
     "role": "Fiber, cable and optical interconnect products",
-    "change": -24.4,
+    "change": -1.89,
     "tags": [
       "fiber"
     ],
     "priceStatus": "ok",
-    "latestClose": 2962.0,
-    "referenceClose": 3918.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 2906.0,
+    "referenceClose": 2962.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4062.T",
@@ -1537,15 +1537,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "component",
     "sub": "Substrate",
     "role": "Advanced IC substrates",
-    "change": -26.46,
+    "change": -0.98,
     "tags": [
       "substrate"
     ],
     "priceStatus": "ok",
-    "latestClose": 6147.0,
-    "referenceClose": 8359.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 6087.0,
+    "referenceClose": 6147.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "COHR",
@@ -1555,15 +1555,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Transceiver",
     "role": "Datacom and telecom optical transceivers",
-    "change": -8.33,
+    "change": 13.14,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 192.80999755859375,
-    "referenceClose": 210.32000732421875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 218.14999389648438,
+    "referenceClose": 192.80999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "LITE",
@@ -1573,15 +1573,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Laser / module",
     "role": "Laser engines and optical module supply",
-    "change": -35.94,
+    "change": 10.77,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 538.5900268554688,
-    "referenceClose": 840.7000122070312,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 596.6199951171875,
+    "referenceClose": 538.5900268554688,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "FN",
@@ -1591,15 +1591,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical manufacturing",
     "role": "Optical module contract manufacturing",
-    "change": -0.05,
+    "change": 0.26,
     "tags": [
       "manufacturing"
     ],
     "priceStatus": "ok",
-    "latestClose": 327.1300048828125,
-    "referenceClose": 327.2900085449219,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 327.9800109863281,
+    "referenceClose": 327.1300048828125,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CIEN",
@@ -1609,15 +1609,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Coherent module",
     "role": "Coherent optical modules and transport platforms",
-    "change": -24.11,
+    "change": 15.26,
     "tags": [
       "coherent"
     ],
     "priceStatus": "ok",
-    "latestClose": 243.38999938964844,
-    "referenceClose": 320.7200012207031,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 280.5400085449219,
+    "referenceClose": 243.38999938964844,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CSCO",
@@ -1627,15 +1627,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Acacia module",
     "role": "Acacia coherent optics and pluggable modules",
-    "change": -10.2,
+    "change": 1.91,
     "tags": [
       "Acacia"
     ],
     "priceStatus": "ok",
-    "latestClose": 93.8499984741211,
-    "referenceClose": 104.51000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 95.63999938964844,
+    "referenceClose": 93.8499984741211,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "NOK",
@@ -1645,15 +1645,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Coherent optics and network system modules",
-    "change": -10.51,
+    "change": 5.35,
     "tags": [
       "coherent"
     ],
     "priceStatus": "ok",
-    "latestClose": 7.659999847412109,
-    "referenceClose": 8.5600004196167,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 8.069999694824219,
+    "referenceClose": 7.659999847412109,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4979.TWO",
@@ -1663,15 +1663,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Transceiver",
     "role": "Optical communication modules and components",
-    "change": -29.08,
+    "change": 19.56,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 317.0,
-    "referenceClose": 447.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 379.0,
+    "referenceClose": 317.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4977.TW",
@@ -1681,15 +1681,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Transceiver",
     "role": "Optical transceiver supplier",
-    "change": -4.62,
+    "change": 14.24,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 165.0,
-    "referenceClose": 173.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 188.5,
+    "referenceClose": 165.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6442.TW",
@@ -1699,15 +1699,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Transceiver component",
     "role": "Optical communication and connector products",
-    "change": -18.29,
+    "change": 15.42,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 1005.0,
-    "referenceClose": 1230.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1160.0,
+    "referenceClose": 1005.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3450.TW",
@@ -1717,15 +1717,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "OSA",
     "role": "Optical subassemblies for transceivers",
-    "change": -24.45,
+    "change": 18.12,
     "tags": [
       "OSA"
     ],
     "priceStatus": "ok",
-    "latestClose": 309.0,
-    "referenceClose": 409.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 365.0,
+    "referenceClose": 309.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3163.TWO",
@@ -1735,15 +1735,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Passive optical",
     "role": "Fiber components used in modules",
-    "change": -22.4,
+    "change": 28.1,
     "tags": [
       "passive"
     ],
     "priceStatus": "ok",
-    "latestClose": 395.0,
-    "referenceClose": 509.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 506.0,
+    "referenceClose": 395.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6530.TWO",
@@ -1753,15 +1753,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical communication module exposure",
-    "change": -19.24,
+    "change": 11.61,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 66.30000305175781,
-    "referenceClose": 82.0999984741211,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 74.0,
+    "referenceClose": 66.30000305175781,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "4908.TWO",
@@ -1771,15 +1771,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical communication module and equipment",
-    "change": -20.22,
+    "change": 21.53,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 144.0,
-    "referenceClose": 180.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 175.0,
+    "referenceClose": 144.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "300308.SZ",
@@ -1789,16 +1789,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "800G / 1.6T",
     "role": "High-speed optical transceiver leader",
-    "change": -18.99,
+    "change": 4.06,
     "tags": [
       "800G",
       "1.6T"
     ],
     "priceStatus": "ok",
-    "latestClose": 448.0,
-    "referenceClose": 553.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 466.20001220703125,
+    "referenceClose": 448.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "300502.SZ",
@@ -1808,15 +1808,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Transceiver",
     "role": "Datacom optical transceivers",
-    "change": -12.19,
+    "change": 8.99,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 172.10000610351562,
-    "referenceClose": 196.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 187.5800018310547,
+    "referenceClose": 172.10000610351562,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "002281.SZ",
@@ -1826,15 +1826,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical devices and modules",
-    "change": -11.01,
+    "change": 3.53,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 91.30000305175781,
-    "referenceClose": 102.5999984741211,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 94.5199966430664,
+    "referenceClose": 91.30000305175781,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "603083.SH",
@@ -1844,15 +1844,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical modules and broadband equipment",
-    "change": -16.29,
+    "change": 11.43,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 104.80999755859375,
-    "referenceClose": 125.19999694824219,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 116.79000091552734,
+    "referenceClose": 104.80999755859375,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "300394.SZ",
@@ -1862,15 +1862,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical engine parts",
     "role": "High-speed module precision components",
-    "change": -17.57,
+    "change": 2.45,
     "tags": [
       "component"
     ],
     "priceStatus": "ok",
-    "latestClose": 122.0,
-    "referenceClose": 148.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 124.98999786376953,
+    "referenceClose": 122.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "688205.SH",
@@ -1880,15 +1880,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical transceiver modules",
-    "change": -10.09,
+    "change": 2.45,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 92.16999816894531,
-    "referenceClose": 102.51000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 94.43000030517578,
+    "referenceClose": 92.16999816894531,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "000988.SZ",
@@ -1898,15 +1898,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical module",
     "role": "Optical communication and laser products",
-    "change": 1.79,
+    "change": 3.68,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 63.2599983215332,
-    "referenceClose": 62.150001525878906,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 65.58999633789062,
+    "referenceClose": 63.2599983215332,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "600498.SH",
@@ -1916,15 +1916,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical network",
     "role": "Optical network systems and modules",
-    "change": 3.13,
+    "change": 4.7,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 27.0,
-    "referenceClose": 26.18000030517578,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 28.270000457763672,
+    "referenceClose": 27.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "5802.T",
@@ -1934,15 +1934,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "module",
     "sub": "Optical device",
     "role": "Optical components and communication devices",
-    "change": -23.16,
+    "change": 11.69,
     "tags": [
       "module"
     ],
     "priceStatus": "ok",
-    "latestClose": 1360.0,
-    "referenceClose": 1770.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1519.0,
+    "referenceClose": 1360.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "ANET",
@@ -1952,15 +1952,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI switch",
     "role": "AI datacenter Ethernet switches",
-    "change": 1.15,
+    "change": 15.51,
     "tags": [
       "switch"
     ],
     "priceStatus": "ok",
-    "latestClose": 170.8000030517578,
-    "referenceClose": 168.86000061035156,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 197.2899932861328,
+    "referenceClose": 170.8000030517578,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CSCO",
@@ -1970,15 +1970,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Switch / router",
     "role": "Enterprise and cloud networking systems",
-    "change": -10.2,
+    "change": 1.91,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 93.8499984741211,
-    "referenceClose": 104.51000213623047,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 95.63999938964844,
+    "referenceClose": 93.8499984741211,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "HPE",
@@ -1988,15 +1988,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Server / networking",
     "role": "AI servers, networking and cloud infrastructure",
-    "change": -18.73,
+    "change": 7.86,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 44.77000045776367,
-    "referenceClose": 55.09000015258789,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 48.290000915527344,
+    "referenceClose": 44.77000045776367,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "DELL",
@@ -2006,15 +2006,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI server",
     "role": "AI server and enterprise infrastructure",
-    "change": -22.57,
+    "change": 4.87,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 328.5299987792969,
-    "referenceClose": 424.29998779296875,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 344.5299987792969,
+    "referenceClose": 328.5299987792969,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "SMCI",
@@ -2024,15 +2024,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI server",
     "role": "AI server platforms and rack-scale systems",
-    "change": -12.72,
+    "change": -6.57,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 28.760000228881836,
-    "referenceClose": 32.95000076293945,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 26.8700008392334,
+    "referenceClose": 28.760000228881836,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "CLS",
@@ -2042,15 +2042,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "ODM / EMS",
     "role": "Cloud hardware and networking manufacturing",
-    "change": -22.16,
+    "change": 16.29,
     "tags": [
       "ODM"
     ],
     "priceStatus": "ok",
-    "latestClose": 206.67999267578125,
-    "referenceClose": 265.5299987792969,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 240.33999633789062,
+    "referenceClose": 206.67999267578125,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "JBL",
@@ -2060,15 +2060,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "EMS",
     "role": "Electronics manufacturing for networking systems",
-    "change": -12.33,
+    "change": 6.34,
     "tags": [
       "EMS"
     ],
     "priceStatus": "ok",
-    "latestClose": 239.08999633789062,
-    "referenceClose": 272.7200012207031,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 254.25,
+    "referenceClose": 239.08999633789062,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "FLEX",
@@ -2078,15 +2078,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "EMS",
     "role": "Electronics manufacturing and cloud hardware",
-    "change": -19.31,
+    "change": 7.45,
     "tags": [
       "EMS"
     ],
     "priceStatus": "ok",
-    "latestClose": 69.77999877929688,
-    "referenceClose": 86.4800033569336,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 74.9800033569336,
+    "referenceClose": 69.77999877929688,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2345.TW",
@@ -2096,16 +2096,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Switch ODM",
     "role": "White-box switch and cloud networking ODM",
-    "change": -20.74,
+    "change": 18.75,
     "tags": [
       "switch",
       "ODM"
     ],
     "priceStatus": "ok",
-    "latestClose": 1280.0,
-    "referenceClose": 1615.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1520.0,
+    "referenceClose": 1280.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2382.TW",
@@ -2115,16 +2115,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI server",
     "role": "AI server and cloud infrastructure ODM",
-    "change": -8.65,
+    "change": -4.82,
     "tags": [
       "server",
       "ODM"
     ],
     "priceStatus": "ok",
-    "latestClose": 290.5,
-    "referenceClose": 318.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 276.5,
+    "referenceClose": 290.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6669.TW",
@@ -2134,16 +2134,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI server",
     "role": "Cloud datacenter server ODM",
-    "change": -14.09,
+    "change": 5.14,
     "tags": [
       "server",
       "ODM"
     ],
     "priceStatus": "ok",
-    "latestClose": 1555.0,
-    "referenceClose": 1810.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1635.0,
+    "referenceClose": 1555.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2317.TW",
@@ -2153,15 +2153,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "EMS / server",
     "role": "AI server and system assembly",
-    "change": -8.55,
+    "change": 7.35,
     "tags": [
       "EMS"
     ],
     "priceStatus": "ok",
-    "latestClose": 224.5,
-    "referenceClose": 245.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 241.0,
+    "referenceClose": 224.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2308.TW",
@@ -2171,16 +2171,16 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Power / thermal",
     "role": "Power, thermal and datacenter infrastructure",
-    "change": -20.97,
+    "change": 17.54,
     "tags": [
       "power",
       "thermal"
     ],
     "priceStatus": "ok",
-    "latestClose": 1055.0,
-    "referenceClose": 1335.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 1240.0,
+    "referenceClose": 1055.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3706.TW",
@@ -2190,15 +2190,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Server",
     "role": "Server and datacenter system integration",
-    "change": -11.46,
+    "change": -2.21,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 68.0,
-    "referenceClose": 76.80000305175781,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 66.5,
+    "referenceClose": 68.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3231.TW",
@@ -2208,15 +2208,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "AI server",
     "role": "AI server and system integration",
-    "change": -12.81,
+    "change": 6.88,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 160.0,
-    "referenceClose": 183.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 171.0,
+    "referenceClose": 160.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "2356.TW",
@@ -2226,15 +2226,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Server",
     "role": "Server and cloud equipment manufacturing",
-    "change": -11.6,
+    "change": -12.45,
     "tags": [
       "server"
     ],
     "priceStatus": "ok",
-    "latestClose": 52.599998474121094,
-    "referenceClose": 59.5,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 46.04999923706055,
+    "referenceClose": 52.599998474121094,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "3380.TW",
@@ -2244,15 +2244,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Networking",
     "role": "Networking products and broadband equipment",
-    "change": -13.19,
+    "change": 7.88,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 26.649999618530273,
-    "referenceClose": 30.700000762939453,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 28.75,
+    "referenceClose": 26.649999618530273,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6285.TW",
@@ -2262,15 +2262,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Network device",
     "role": "Wireless and networking equipment",
-    "change": -22.77,
+    "change": 17.63,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 164.5,
-    "referenceClose": 213.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 193.5,
+    "referenceClose": 164.5,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "000988.SZ",
@@ -2280,15 +2280,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Optical systems",
     "role": "Optical communication and laser systems",
-    "change": 1.79,
+    "change": 3.68,
     "tags": [
       "system"
     ],
     "priceStatus": "ok",
-    "latestClose": 63.2599983215332,
-    "referenceClose": 62.150001525878906,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 65.58999633789062,
+    "referenceClose": 63.2599983215332,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "600498.SH",
@@ -2298,15 +2298,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Optical network",
     "role": "Optical transmission and network equipment",
-    "change": 3.13,
+    "change": 4.7,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 27.0,
-    "referenceClose": 26.18000030517578,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 28.270000457763672,
+    "referenceClose": 27.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "000063.SZ",
@@ -2316,15 +2316,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Telecom equipment",
     "role": "Telecom and datacenter network equipment",
-    "change": 3.07,
+    "change": -0.5,
     "tags": [
       "telecom"
     ],
     "priceStatus": "ok",
-    "latestClose": 28.200000762939453,
-    "referenceClose": 27.360000610351562,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 28.059999465942383,
+    "referenceClose": 28.200000762939453,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6701.T",
@@ -2334,15 +2334,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "Network systems",
     "role": "Telecom, submarine and network systems",
-    "change": -10.99,
+    "change": -0.05,
     "tags": [
       "network"
     ],
     "priceStatus": "ok",
-    "latestClose": 4317.0,
-    "referenceClose": 4850.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 4315.0,
+    "referenceClose": 4317.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   },
   {
     "ticker": "6702.T",
@@ -2352,15 +2352,15 @@ window.HEATMAP_COMPANIES = [
     "segment": "system",
     "sub": "ICT systems",
     "role": "ICT infrastructure and network systems",
-    "change": -11.15,
+    "change": 7.36,
     "tags": [
       "ICT"
     ],
     "priceStatus": "ok",
-    "latestClose": 3218.0,
-    "referenceClose": 3622.0,
-    "priceDate": "2026-11-06",
-    "referenceDate": "2026-10-30"
+    "latestClose": 3455.0,
+    "referenceClose": 3218.0,
+    "priceDate": "2026-11-13",
+    "referenceDate": "2026-11-06"
   }
 ];
 
