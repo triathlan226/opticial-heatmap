@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-14T16:20:00.362861+00:00",
+  "updated_at": "2026-11-21T17:03:38.791014+00:00",
   "source": "Google Sheet / remote CSV",
   "rows": 126,
   "quote_symbols_updated": 97,
   "quote_symbols_failed": 0,
-  "date_range": "2026-11-06 → 2026-11-13",
+  "date_range": "2026-11-13 → 2026-11-20",
   "price_status_counts": {
     "ok": 126
   },
